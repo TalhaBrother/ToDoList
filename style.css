@@ -1,0 +1,190 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: "Poppins";
+}
+.main{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(35, 102, 184);
+    height: 100vh;
+}
+.ToDoList{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 1rem;
+    height: 80vh;
+    width: 30%;
+    overflow:auto;
+    margin-top: 5rem;
+}
+.head{
+    display: flex;
+    width: 90%;
+    height: 100px;
+    margin-top: 2rem;
+    align-items: center;
+    justify-content: space-around;
+   
+}
+.head h1{
+    font-weight: 600;
+}
+.head img{
+    height: 3rem;
+    width: 3rem;
+}
+.input{
+    width: 85%;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-around;
+}
+.input button{
+    padding: 1rem 2rem 1rem 2rem;
+    font-size: large;
+    border: none;
+    border-radius: 1.8rem;
+    color: white;
+    cursor: pointer;
+    margin-left: -7rem;
+    background-color: rgb(255, 94, 0)
+    
+    
+  
+}
+.input button:hover{
+    background-color: rgb(216, 81, 2)
+    
+}
+#todoinput{
+    padding: 1rem;
+    font-size:medium;
+    border: none;
+    border-radius: 1.8rem;
+    width: 80%;
+    background-color: rgb(229, 228, 228);
+    color: black;
+}
+#todoinput::placeholder{
+    color:black
+}
+#todoinput:focus{
+    outline: none;
+    border: none;
+    
+}
+#todoinput:hover{
+    background-color: rgb(201, 201, 201);
+}
+.todobox{
+    width: 90%;
+    height: 20rem;
+    margin-top:1em ;
+    overflow: auto;
+}
+.todo{
+    background-color: white;
+    height: 2rem;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   border: none;
+    margin-bottom: 0.5rem;
+    padding: 0.5em;
+}
+.todo:hover{
+    background-color:rgb(201, 201, 201);
+    border-radius: 1.5rem;
+}
+.update{
+    border-radius: 1rem;
+    border: none;
+    background-color: rgb(255, 94, 0);
+    padding: 0.5rem;
+    color: white;
+
+}
+.cross{
+    border: none;
+    font-size: larger;
+    cursor: pointer;
+    padding: 1px; 
+    width: 10%;
+    background-color: transparent;
+}
+.cross:hover{
+    background-color: rgb(180, 4, 4);
+    color: white;
+    border-radius: 0.5em;
+    
+}
+
+.btnDiv {
+    display: flex;
+    gap: 1rem;
+    width: 90%;
+    align-items: center;
+  
+    
+}
+.Tick{
+  
+   border: none;
+    cursor: pointer;
+    background-color: transparent;
+   font-size:x-large;
+    font-weight: bold;
+    color: rgb(255, 94, 0)
+    
+    
+}
+.fa-circle-o{
+    color: red;
+}
+
+@media (max-width:1100px) and (min-width:950px) {
+    .ToDoList{
+        width: 35%;
+    }
+    
+}
+@media (max-width:950px) and (min-width:800px) {
+    .ToDoList{
+        width: 40%;
+    }
+    
+}
+@media (max-width:800px) and (min-width:650px) {
+    .ToDoList{
+        width: 50%;
+    }
+    
+}
+@media (max-width:650px) and (min-width:500px) {
+    .ToDoList{
+        width: 60%;
+    }
+    
+}
+@media (max-width:500px) and (min-width:400px) {
+    .ToDoList{
+        width: 70%;
+    }
+    
+}
+@media (max-width:400px) and (min-width:350px) {
+    .ToDoList{
+        width: 80%;
+    }
+    
+}
+@media (max-width:350px) and (min-width:250px) {
+    .ToDoList{
+        width: 90%;
+    }
+    
+}
