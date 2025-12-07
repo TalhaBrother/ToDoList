@@ -1,4 +1,4 @@
-let todos = ["Running", "Exercise", "Reading"]
+let todos = []
 let todobox = document.querySelector(".todobox")
 let editIndex=null
 
