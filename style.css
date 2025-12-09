@@ -68,6 +68,8 @@
 #todoinput{
     padding: 1rem;
     font-size:medium;
+    font-weight: 500;
+    color: white;
     border: none;
     border-radius: 15px;
     width: 70%;
@@ -80,11 +82,11 @@
     color:white;
     opacity: 0.8;
 }
-/* #todoinput:focus{
+#todoinput:focus{
     outline: none;
     border: none;
     
-} */
+}
 /* #todoinput:hover{
     background-color: rgb(201, 201, 201);
 } */
@@ -157,7 +159,15 @@
 .fa-circle-o{
     color: red;
 }
-
+.noTodos{
+    color: white;
+    text-align: center;
+    border:1px solid grey;
+    background-color: rgba(128, 128, 128, 0.8);
+    border-radius: 10px;
+    
+   
+}
 @media (max-width:1100px) and (min-width:950px) {
     .ToDoList{
         width: 35%;

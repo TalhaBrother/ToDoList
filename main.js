@@ -21,6 +21,7 @@ function rendertodo() {
     if (todos.length < 1) {
         let todoDiv = document.createElement("div")
         todoDiv.innerText = "There are no todos!"
+        todoDiv.className = "noTodos"
         todobox.appendChild(todoDiv)
         return
     }
